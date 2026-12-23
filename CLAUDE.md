@@ -8,7 +8,9 @@ Web app that compares a CV with a job offer, presented like a dating app: two pr
 
 - `npm run dev`: start the local server at http://localhost:3000
 - `npm run lint`: run ESLint
-- `npm run build`: create the production build, including the type check
+- `npm run typecheck`: generate the route types and run TypeScript
+- `npm run format`: format the code with Prettier
+- `npm run build`: create the production build
 
 ## Architecture
 
@@ -47,3 +49,4 @@ Web app that compares a CV with a job offer, presented like a dating app: two pr
 
 - Do not commit to `main`. Use one branch and one pull request per task.
 - Follow Conventional Commits, with one logical change per commit.
+- Run typecheck, lint and `npm run format:check` before every commit.
